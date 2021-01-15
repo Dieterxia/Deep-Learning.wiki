@@ -1,1 +1,1 @@
-## [深度学习](https://github.com/Dieterxia/Concepts-Machine-Learning/wiki)
+## [深度学习](https://github.com/Dieterxia/Deep-Learning/wiki)
