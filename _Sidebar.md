@@ -1,1 +1,1 @@
-## [深度学习](https://github.com/Dieterxia/Deep-Learning/wiki)
+## [深度学习](http://localhost:4569/Home)
