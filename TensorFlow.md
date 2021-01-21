@@ -99,9 +99,10 @@ Tensorflow 2.x默认动态图
 * 参照[https://zhuanlan.zhihu.com/p/74441082](https://zhuanlan.zhihu.com/p/74441082)
 
 # 3. TensorBoard
-[TensorBoard](https://blog.csdn.net/gsww404/article/details/78605784)使数据之类可以实时可视化。
+TensorBoard使数据之类可以实时可视化。
 
 ## 3.1 TensorBoard构建代码
+[??](https://blog.csdn.net/gsww404/article/details/78605784)
 
 ## 3.2 Tensorflow命令行激活
 * 命令行开启
@@ -114,7 +115,7 @@ Tensorflow 2.x默认动态图
   * 只能 python3 -m tensorboard.main --logdir=<path>
   * 执行操作使服务器port转发至本地 https://zhuanlan.zhihu.com/p/31457591
   * 或者直接输入网址到http://129.187.227.151:6006/
-*  [port被占用](https://blog.csdn.net/weixin_38502181/article/details/85122444)
+* [port被占用](https://blog.csdn.net/weixin_38502181/article/details/85122444)
   * lsof -i:6006查看pid
   * kill -9 pid-数
  
