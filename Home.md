@@ -4,5 +4,5 @@
 
 ## 2. 编程框架
 * 2.1 [[静态动态图]]
-* 2.2 [[Tensorflow]]
-* 2.3 [[Pytorch]]
+* 2.2 [[TensorFlow]]
+* 2.3 [[PyTorch]]
