@@ -102,7 +102,14 @@ Tensorflow 2.x默认动态图
 TensorBoard使数据之类可以实时可视化。
 
 ## 3.1 TensorBoard构建代码
-[??](https://blog.csdn.net/gsww404/article/details/78605784)
+* [TensorBoard构建流程](https://blog.csdn.net/gsww404/article/details/78605784)
+  1. 添加（数据， 损失函数，指标metric...）曲线，（输入，输出，特征图...）图片，（参数weights, 梯度）直方图节点：tf.summary.scalar/image/histogram()等
+  2. 汇总记录节点：merged = tf.summary.merge_all()
+  3. 运行汇总节点：summary = sess.run(merged)，得到汇总结果
+  4. 日志书写器实例化：summary_writer = tf.summary.FileWriter(logdir, graph=sess.graph)，实例化的同时传入 graph 将当前计算图写入日志
+  5. 调用日志书写器实例对象summary_writer的add_summary(summary, global_step=i)方法将所有汇总日志写入文件
+  6. 调用日志书写器实例对象summary_writer的close()方法写入内存，否则它每隔120s写入一次
+* TensorBoard会显示计算图，通过tf.name_scope()或者tf.variable_scope()来给共同功能的节点共同的命名空间。
 
 ## 3.2 Tensorflow命令行激活
 * 命令行开启
