@@ -78,8 +78,10 @@ Tensorflow 1.x构建静态图
 * [样本迭代器](https://blog.csdn.net/Strive_For_Future/article/details/92586649) 可以用tf.data.Dataset.from_tensor_slices(tensor)将整个tensor数据集沿第一维度切片和tf.data.Dataset.from_generator()通过一个生成器遍历数据集
 
 ## 1.3 执行
-* 在会话 (Session) 的上下文 (context) 中执行图.
-* 
+* [https://wiki.jikexueyuan.com/project/tensorflow-zh/get_started/basic_usage.html](https://wiki.jikexueyuan.com/project/tensorflow-zh/get_started/basic_usage.html)
+* 使用图 (graph) 来表示计算任务.
+* 在会话 (Session) 的上下文 (context) 中执行图。
+* 使用 feed 和 fetch 可以为任意的操作(arbitrary operation) 赋值或者从其中获取数据.
 
 # 2. Eager
 Tensorflow 2.x默认动态图
