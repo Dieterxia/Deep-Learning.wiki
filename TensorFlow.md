@@ -3,7 +3,7 @@
 # 1. 构建图
 Tensorflow 1.x构建静态图
 
-## 1.1 TensorFlow基础方法
+## 1.1 TensorFlow基础函数
 * tf.less(x,y,name=None) 检测tensor x<y? 返回值是一个bool型的tensor
 * tf.logical_and(x, y, name=None) 返回 x AND y
 * tf.cond(pred, fn1, fn2, name=None): result = tf.cond(x < y, lambda: tf.add(x, z), lambda: tf.square(y)) → x<y:则返回x+z, 反之y^2。 但涉及到的比如z的算法不管哪种情况都会被执行。
@@ -77,7 +77,7 @@ Tensorflow 1.x构建静态图
  ```
 * [样本迭代器](https://blog.csdn.net/Strive_For_Future/article/details/92586649) 可以用tf.data.Dataset.from_tensor_slices(tensor)将整个tensor数据集沿第一维度切片和tf.data.Dataset.from_generator()通过一个生成器遍历数据集
 
-## 1.3 执行
+## 1.3 执行图
 * [https://wiki.jikexueyuan.com/project/tensorflow-zh/get_started/basic_usage.html](https://wiki.jikexueyuan.com/project/tensorflow-zh/get_started/basic_usage.html)
 * 使用图 (graph) 来表示计算任务.
 * 在会话 (Session) 的上下文 (context) 中执行图。
