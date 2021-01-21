@@ -1,3 +1,4 @@
 ---
 Tensorflow.md: TensorfFow.md
 TensorfFow.md: TensorFlow.md
+Pytorch.md: PyTorch.md
