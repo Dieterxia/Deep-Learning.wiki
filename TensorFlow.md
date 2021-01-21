@@ -112,8 +112,8 @@ TensorBoard使数据之类可以实时可视化。
   * tensorboard --logdir=<path> --port=6005 默认port为6006，可以改
   * 打开浏览器 http://localhost:6005/ 可以看到可视化数据
 * 远程操作
-  * 只能 python3 -m tensorboard.main --logdir=<path>
-  * 执行操作使服务器port转发至本地 https://zhuanlan.zhihu.com/p/31457591
+  * 只能 python3 -m tensorboard.main --logdir=\<path>
+  * [执行操作使服务器port转发至本地](https://zhuanlan.zhihu.com/p/31457591)
   * 或者直接输入网址到http://129.187.227.151:6006/
 * [port被占用](https://blog.csdn.net/weixin_38502181/article/details/85122444)
   * lsof -i:6006查看pid
