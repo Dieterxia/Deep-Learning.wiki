@@ -98,4 +98,25 @@ Tensorflow 2.x默认动态图
 * 使用tf.numpy_function
 * 参照[https://zhuanlan.zhihu.com/p/74441082](https://zhuanlan.zhihu.com/p/74441082)
 
+# 3. TensorBoard
+[TensorBoard](https://blog.csdn.net/gsww404/article/details/78605784)使数据之类可以实时可视化。
+
+## 3.1 TensorBoard构建代码
+
+## 3.2 Tensorflow命令行激活
+* 命令行开启
+  * tensorboard --logdir <path>
+  * 或者 tensorboard --logdir . 加载所有日志文件
+  * 或者 tensorboard --logdir=1:<path1>,2:<path2>… 加载多个
+  * tensorboard --logdir=<path> --port=6005 默认port为6006，可以改
+  * 打开浏览器 http://localhost:6005/ 可以看到可视化数据
+* 远程操作
+  * 只能 python3 -m tensorboard.main --logdir=<path>
+  * 执行操作使服务器port转发至本地 https://zhuanlan.zhihu.com/p/31457591
+  * 或者直接输入网址到http://129.187.227.151:6006/
+*  [port被占用](https://blog.csdn.net/weixin_38502181/article/details/85122444)
+  * lsof -i:6006查看pid
+  * kill -9 pid-数
+ 
+
 
