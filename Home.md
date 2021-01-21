@@ -3,6 +3,6 @@
 * 1.1 [[正则化]]
 
 ## 2. 编程框架
-* 静态动态图
-* Tensorflow
-* Pytorch
+* 2.1 [[静态动态图]]
+* 2.2 [[Tensorflow]]
+* 2.3 [[Pytorch]]
