@@ -128,4 +128,4 @@ TensorBoard使数据之类可以实时可视化。
 
 # 文献引用
 <div id="refer-anchor-1"></div>
-- [1] [TensorBoard构建](https://blog.csdn.net/gsww404/article/details/78605784)
+* [1] [TensorBoard构建](https://blog.csdn.net/gsww404/article/details/78605784)
