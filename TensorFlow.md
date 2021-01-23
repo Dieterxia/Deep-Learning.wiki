@@ -102,7 +102,7 @@ Tensorflow 2.x默认动态图
 TensorBoard使数据之类可以实时可视化。
 
 ## 3.1 TensorBoard构建代码
-* [TensorBoard构建流程](https://blog.csdn.net/gsww404/article/details/78605784)
+* TensorBoard构建流程[\[1\]](#refer-anchor-1)
   1. 添加（数据， 损失函数，指标metric...）曲线，（输入，输出，特征图...）图片，（参数weights, 梯度）直方图节点：tf.summary.scalar/image/histogram()等
   2. 汇总记录节点：merged = tf.summary.merge_all()
   3. 运行汇总节点：summary = sess.run(merged)，得到汇总结果
@@ -125,6 +125,7 @@ TensorBoard使数据之类可以实时可视化。
 * [port被占用](https://blog.csdn.net/weixin_38502181/article/details/85122444)
   * lsof -i:6006查看pid
   * kill -9 pid-数
- 
 
-
+# 文献引用
+<div id="refer-anchor-1"></div>
+- [1] [TensorBoard构建](https://blog.csdn.net/gsww404/article/details/78605784)
